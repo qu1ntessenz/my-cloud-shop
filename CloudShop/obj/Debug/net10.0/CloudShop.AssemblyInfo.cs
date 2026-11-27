@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CloudShop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3bc5844d13daaaab6208891d713fa61a77721618")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5e79caf7673f53bb9b89534f193664cfa0658267")]
 [assembly: System.Reflection.AssemblyProductAttribute("CloudShop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CloudShop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

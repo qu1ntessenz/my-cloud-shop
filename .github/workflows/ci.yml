@@ -25,11 +25,14 @@ jobs:
         # Шаг CI: Проверяем, что C#-код компилируется без синтаксических ошибок
         run: dotnet build ./CloudShop/CloudShop.csproj --configuration Release
 
-           - name: Set lower case owner name
-        run: |
-          echo "OWNER_LC=${OWNER,,}" >> $GITHUB_ENV
-        env:
-          OWNER: '${{ github.repository_owner }}'
+      - name: Login to GitHub Container Registry
+        # Авторизуемся в реестре ghcr.io с помощью временного системного токена
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Build and push Docker image
         # Шаг CD: Собираем контейнер из Dockerfile и публикуем его в облачный реестр
         uses: docker/build-push-action@v5
